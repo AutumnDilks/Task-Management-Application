@@ -1,0 +1,16 @@
+[
+    {
+        "title": "task management application ",
+        "description": "built in command line app in python to track and mange tasks etc ",
+        "priority": "high ",
+        "deadline": "2026-04-12",
+        "status": "pending"
+    },
+    {
+        "title": "github",
+        "description": "add to github",
+        "priority": "high",
+        "deadline": "2026-05-06",
+        "status": "completed"
+    }
+]
